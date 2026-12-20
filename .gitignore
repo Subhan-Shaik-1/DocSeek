@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded benchmark data and saved indexes
+data/
+indexes/
+
+# Secrets
+.env
+.streamlit/secrets.toml
